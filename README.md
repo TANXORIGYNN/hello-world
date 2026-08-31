@@ -1,2 +1,2 @@
 # hello-world
-im just learning
+im just learning and tryin
